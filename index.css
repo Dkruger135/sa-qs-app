@@ -1,0 +1,32 @@
+@import "./styles/theme.css";
+@import "./styles/layout.css";
+@import "./styles/dashboard.css";
+
+@media print {
+  input,
+  select,
+  textarea,
+  button,
+  .stage-tiles,
+  .pager-bar,
+  section:has(input[type="number"]),
+  section:has(input[type="checkbox"]):not(:has(table)) {
+    display: none !important;
+  }
+
+  .summary-page-view section p,
+  .summary-page-view section h3 {
+    display: block !important;
+  }
+
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  section {
+    border: 1px solid #ccc !important;
+    break-inside: avoid;
+    margin-bottom: 12px;
+  }
+}
