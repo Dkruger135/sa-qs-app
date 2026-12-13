@@ -1,0 +1,38 @@
+[
+  {
+    "key": "cement50kg",
+    "label": "42.5N Cement 50kg bag",
+    "url": "",
+    "packDivisor": 1
+  },
+  {
+    "key": "stockBrick",
+    "label": "Clay stock brick (pallet of 500)",
+    "url": "",
+    "packDivisor": 500
+  },
+  {
+    "key": "brickforceRoll20m",
+    "label": "Brickforce 20m roll",
+    "url": "",
+    "packDivisor": 1
+  },
+  {
+    "key": "dpcRoll30m",
+    "label": "DPC 30m roll",
+    "url": "",
+    "packDivisor": 1
+  },
+  {
+    "key": "ref193Sheet",
+    "label": "Ref 193 mesh sheet (6.0m x 2.4m)",
+    "url": "",
+    "packDivisor": 1
+  },
+  {
+    "key": "flooringPerM2.porcelain",
+    "label": "Porcelain floor tile (price per m2)",
+    "url": "",
+    "packDivisor": 1
+  }
+]
